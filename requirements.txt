@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+
+python-docx
+openpyxl
+pandas
+numpy
+
+google-generativeai
+requests
+pdfplumber
+llama-cpp-python>=0.3.16
